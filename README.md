@@ -11,4 +11,4 @@ to mark it complete.
 
 ## How to use it
 
-Download `index.html` and open it in your browser.
+Download `todo.html` and open it in your browser.
